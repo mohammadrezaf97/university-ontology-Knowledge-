@@ -1,8 +1,4 @@
-# 🏛️ University Ecosystem Semantic Digital Twin
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![OWL 2 DL](https://img.shields.io/badge/OWL-2%20DL-blue.svg)](https://www.w3.org/TR/owl2-overview/)
-[![SHACL](https://img.shields.io/badge/SHACL-Validation-green.svg)](https://www.w3.org/TR/shacl/)
+# 🏛️ University Ecosystem Semantic Digital
 
 A production-ready Semantic Digital Twin of a university ecosystem, leveraging **Automated Reasoning** and **SHACL validation** for intelligent knowledge inference and data integrity.
 
